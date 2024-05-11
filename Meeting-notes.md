@@ -15,20 +15,31 @@
 * Does anyone need help?
 
 ### Tasks
-* Add the ability to get teams from the db
-* Add the ability to save game schedule to the db
+* Nate - Add the ability to get teams from the db
+* Nate - Add the ability to save game schedule to the db
+    * Understand what the output should look like
 * Ensure there is a good balance between early and late game times for 1 team
 * Ensure there is at least 3 days before a team plays again
-* Add the ability to read ice times from the excel doc
+* Michael - Add the ability to read ice times from the excel doc
+    * Better way to represent the read data
 * Investigate if AI would be helpful
 * Investigate if a cpu scheduling algorithm would be helpful
-* 
-* 
+* Improvements for the analyzer
+* Code smells
+    * Hardcoded items
+* Marcus - Understand what the shortcomings of the current implementation
+    * What changes does jake have to make after generating schedule
+* Nate - Clean up his code on a new branch 
+
+
+
 
 ## Action Items
 * @all complete the tour of GO
+    * Nate and Marcus are done
 * @all get familiar with the current scheduling code
 * @all get familiar with the powerplay backend code/db
-*
+* @Eli Find out how the scheduler will integrate with the back end
+* @Eli Make the tasks in the project 
  
 
