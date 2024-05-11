@@ -8,6 +8,7 @@
     * If you have tons of time to spend on this, don't go too crazy so others can have an opportunity to contribute
 * Tasking
     * Where to put the project i.e. Jake's repo or ours
+        * We decided to put it in our repo
     * Brainstorm a task list
     * Assign tasks to people
 * Is AI needed/useful for this scheduling
