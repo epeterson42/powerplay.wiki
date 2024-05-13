@@ -1,12 +1,14 @@
-# May 10 2024
+# May 13 2024
 
 ## Follow up
 * @all complete the tour of GO
-    * Nate and Marcus are done
+    * DONE: Nate and Marcus
 * @all get familiar with the current scheduling code
+    * DONE: 
 * @all get familiar with the powerplay backend code/db
+    * DONE: 
 * @Eli Find out how the scheduler will integrate with the back end
-* @Eli Make the tasks in the project 
+* DONE - @Eli Make the tasks in the project 
 
 ## Discussion topics
 * Follow up on last meetings tasks
@@ -14,7 +16,7 @@
 
 
 ## Action Items
-*
+* @Eli Find out how the scheduler will integrate with the back end
 
 
 _______________________________________________________________
