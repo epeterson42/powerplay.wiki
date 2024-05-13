@@ -11,12 +11,13 @@
 * DONE - @Eli Make the tasks in the project 
 
 ## Discussion topics
-* Follow up on last meetings tasks
+* There was a backend team lead meeting - we may be not working off this fork but all on the main page.
 * 
 
 
 ## Action Items
 * @Eli Find out how the scheduler will integrate with the back end
+* @all request access to figma - link in backend chat on slack
 
 
 _______________________________________________________________
