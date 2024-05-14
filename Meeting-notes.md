@@ -2,7 +2,7 @@
 
 ## Follow up
 * @all complete the tour of GO
-    * DONE: Nate, Nate, and Marcus
+    * DONE: Nate, Nate, Eli, and Marcus
 * @all get familiar with the current scheduling code
     * DONE: Marcus, Nate 
 * @all get familiar with the powerplay backend code/db
