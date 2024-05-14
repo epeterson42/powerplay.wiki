@@ -2,11 +2,11 @@
 
 ## Follow up
 * @all complete the tour of GO
-    * DONE: Nate and Marcus
+    * DONE: Nate, Nate, and Marcus
 * @all get familiar with the current scheduling code
-    * DONE: 
+    * DONE: Marcus, Nate 
 * @all get familiar with the powerplay backend code/db
-    * DONE: 
+    * DONE: Nate, 
 * @Eli Find out how the scheduler will integrate with the back end
 * DONE - @Eli Make the tasks in the project 
 
@@ -16,7 +16,8 @@
 
 
 ## Action Items
-* @Eli Find out how the scheduler will integrate with the back end
+* @Nate Find out how the scheduler will integrate with the back end
+    * Api and admin interface on the front end?
 * @all request access to figma - link in backend chat on slack
 
 
