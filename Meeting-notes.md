@@ -1,3 +1,22 @@
+# May 16 2024
+
+## Follow up
+* @all get familiar with the current scheduling code
+    * DONE: Marcus, Nate 
+* @all get familiar with the powerplay backend code/db
+    * DONE: Nate, 
+* @Nate Find out how the scheduler will integrate with the back end
+    * Api and admin interface on the front end?
+
+## Discussion topics
+* Our tasks were added to the main power play repo
+* What are everyone's thoughts to moving over there and not doing a fork? Other teams seem to want to go this way
+
+## Action Items
+* 
+
+
+
 # May 13 2024
 
 ## Follow up
