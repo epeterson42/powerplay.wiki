@@ -14,7 +14,9 @@ _____________________________________________________________________
 * What are everyone's thoughts to moving over there and not doing a fork? Other teams seem to want to go this way
 
 ## Action Items
-* 
+* @Marcus @Michael @Zane access to powerplay
+* @Eli Add unit test issues
+* @Nate add endpoint issue for generating schedule
 
 _____________________________________________________________________
 # May 13 2024
