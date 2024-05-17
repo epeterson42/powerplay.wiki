@@ -1,5 +1,24 @@
+# May 17 2024
+
+## Follow up
+* @all get familiar with the current scheduling code
+    * DONE: Marcus, Nate 
+* @all get familiar with the powerplay backend code/db
+    * DONE: Nate, 
+* @Marcus @Michael @Zane access to powerplay
+* DONE - @Eli Add unit test issues
+* @Nate add endpoint issue for generating schedule
+
+## Discussion topics
+* Tuesday demo
+
+## Action Items
+*
+
+
+
 _____________________________________________________________________
-# May 16 2024
+# May 15 2024
 
 ## Follow up
 * @all get familiar with the current scheduling code
